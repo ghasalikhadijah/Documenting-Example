@@ -13,3 +13,5 @@ Patient Data: The primary dataset used for this analysis is the "patient_data.cs
 - Excel - This was used for data cleaning [Download here](https://microsoft.com)
 - SQL server - This was used for data analysis
 - PowerBI - This was used for creating reports
+
+### Data Cleaning/Preparation
