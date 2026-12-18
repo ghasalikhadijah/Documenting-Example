@@ -9,6 +9,10 @@
 This data project aims to provide insight into the performance of Iye Hospital over the past year by analyzing various aspects of the hospital data we seek
 identify trens, make data-driven recommendations and gain a deeper understanding of the hospital's performance.
 
+
+<img width="1368" height="727" alt="18 DECEMBER" src="https://github.com/user-attachments/assets/2a851597-9ab7-4d02-be3c-d37a9ebe4074" />
+
+
 ### Data Sources
 
 Patient Data: The primary dataset used for this analysis is the "patient_data.csv" file, containing detailed information about each patient attended to.
